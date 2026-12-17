@@ -1,8 +1,8 @@
 {
-    "currently_under_test": true,
+    "currently_under_test": false,
     "days_until_next_test": 2,
-    "end_datetime": "2026-12-16T19:55:50.903254",
-    "end_epoch": 1797450950.903254,
+    "end_datetime": "2026-12-17T18:11:33.308389",
+    "end_epoch": 1797531093.308389,
     "name": "SSH_attackers_probers",
     "previous_end_datetime": "2026-12-16T19:55:50.903254",
     "previous_end_epoch": 1797450950.903254,
