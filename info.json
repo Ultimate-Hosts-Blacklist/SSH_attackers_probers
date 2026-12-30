@@ -1,17 +1,17 @@
 {
-    "currently_under_test": false,
+    "currently_under_test": true,
     "days_until_next_test": 2,
     "end_datetime": "2026-12-29T11:50:18.884659",
     "end_epoch": 1798545018.884659,
     "name": "SSH_attackers_probers",
-    "previous_end_datetime": "2026-12-28T22:11:09.583015",
-    "previous_end_epoch": 1798495869.583015,
-    "previous_start_datetime": "2026-12-28T19:59:33.331937",
-    "previous_start_epoch": 1798487973.331937,
+    "previous_end_datetime": "2026-12-29T11:50:18.884659",
+    "previous_end_epoch": 1798545018.884659,
+    "previous_start_datetime": "2026-12-29T11:45:32.011587",
+    "previous_start_epoch": 1798544732.011587,
     "pyfunceble": {
         "config": {}
     },
     "raw_link": "",
-    "start_datetime": "2026-12-29T11:45:32.011587",
-    "start_epoch": 1798544732.011587
+    "start_datetime": "2026-12-30T11:21:59.173252",
+    "start_epoch": 1798629719.173252
 }
